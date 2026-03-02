@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- FORM SECTION -->
+  <div class="form-section">
+    <h2>Smart Resume Builder</h2>
+
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="phone" placeholder="Phone">
+
+    <textarea id="summary" placeholder="Professional Summary"></textarea>
+    <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+    <textarea id="education" placeholder="Education"></textarea>
+    <textarea id="experience" placeholder="Experience"></textarea>
+
+    <label>Upload Profile Photo</label>
+    <input type="file" id="photo" accept="image/*">
+
+    <div class="buttons">
+      <button onclick="changeTemplate('modern')">Modern</button>
+      <button onclick="changeTemplate('classic')">Classic</button>
+      <button onclick="toggleDarkMode()">Dark Mode</button>
+      <button onclick="downloadPDF()">Download PDF</button>
+    </div>
+  </div>
+
+  <!-- RESUME PREVIEW -->
+  <div class="resume-section" id="resume">
+    <img id="r-photo" class="profile-photo">
+    <h1 id="r-name">Your Name</h1>
+    <p id="r-email"></p>
+    <p id="r-phone"></p>
+
+    <h3>Summary</h3>
+    <p id="r-summary"></p>
+
+    <h3>Skills</h3>
+    <ul id="r-skills"></ul>
+
+    <h3>Education</h3>
+    <p id="r-education"></p>
+
+    <h3>Experience</h3>
+    <p id="r-experience"></p>
+  </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
